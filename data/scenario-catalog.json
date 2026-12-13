@@ -1,0 +1,23 @@
+[
+  {
+    "id": "fresh-01",
+    "file": "scenario.json",
+    "gameName": "小满草莓",
+    "sprite": "strawberry",
+    "gameAliasOnly": true
+  },
+  {
+    "id": "fresh-02",
+    "file": "scenarios/fresh-02.json",
+    "gameName": "晨光牛奶",
+    "sprite": "milk",
+    "gameAliasOnly": true
+  },
+  {
+    "id": "fresh-03",
+    "file": "scenarios/fresh-03.json",
+    "gameName": "元气番茄",
+    "sprite": "tomato",
+    "gameAliasOnly": true
+  }
+]

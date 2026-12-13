@@ -1,0 +1,99 @@
+{
+  "verified": true,
+  "readOnly": true,
+  "checkedAt": "2026-12-13T09:04:05.438Z",
+  "endpoint": "wss://test.finney.opentensor.ai:443",
+  "genesis": "0x8f9cf856bf558a14440e75569c9e58594757048d7b3a84b5d25f6bd978263105",
+  "netuid": 707,
+  "challengeHash": "ee910be9d49244f8d33cd053fd0d06ad6ef95e22842311d75bcd7858cf9079ee",
+  "decisionHash": "f9aa2ded008e999a8a2fedf8546460118dc1865b6abb9a309cbf56f60a55956a",
+  "txHash": "0x266c42dad4142c072b2e9411163335c8ddf73853cf9353201ee0921c796b3889",
+  "block": 8650702,
+  "blockHash": "0xf9aa5741cfbfd21c8d66d8207ceb6ced4dcf206828c7e205e2bb7563c05ced1d",
+  "extrinsicIndex": 7,
+  "validatorHotkey": "5CLZXR2J3FGDM5LW6iYQ7sJDKm8XRULZ6XsMDyezt6kF9yqf",
+  "validatorUid": 0,
+  "signerNonce": 2,
+  "validatorPermitAtBlock": true,
+  "call": {
+    "args": {
+      "netuid": "707",
+      "dests": [
+        "1",
+        "2"
+      ],
+      "weights": [
+        "65,535",
+        "65,535"
+      ],
+      "version_key": "0"
+    },
+    "method": "setWeights",
+    "section": "subtensorModule"
+  },
+  "feeRao": "0",
+  "miners": [
+    {
+      "hotkey": "5Fq4UsHdfd4BJ2A71WhzzizGt2tbGKM6JMG6kV85k75rXxV2",
+      "uid": 1
+    },
+    {
+      "hotkey": "5CoSqz8BLqNca83NCHqhR8e6NiArW5HbBxsgQjNkdCFhZGs2",
+      "uid": 2
+    }
+  ],
+  "rawU16": [
+    [
+      1,
+      65535
+    ],
+    [
+      2,
+      65535
+    ]
+  ],
+  "normalized": [
+    {
+      "uid": 1,
+      "weight": 0.5
+    },
+    {
+      "uid": 2,
+      "weight": 0.5
+    }
+  ],
+  "events": [
+    {
+      "section": "subtensorModule",
+      "method": "WeightsSet",
+      "data": [
+        707,
+        0
+      ]
+    },
+    {
+      "section": "transactionPayment",
+      "method": "TransactionFeePaid",
+      "data": [
+        "5FLaePMjtYqXDHSduQGitcDw8rx9uzpvksDt1podjUuYXWb2",
+        0,
+        0
+      ]
+    },
+    {
+      "section": "system",
+      "method": "ExtrinsicSuccess",
+      "data": [
+        {
+          "weight": {
+            "refTime": 115054796000,
+            "proofSize": 10343802
+          },
+          "class": "Normal",
+          "paysFee": "No"
+        }
+      ]
+    }
+  ],
+  "runRewardVerified": false
+}

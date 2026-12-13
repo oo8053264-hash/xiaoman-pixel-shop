@@ -1,0 +1,382 @@
+{
+  "groups": [
+    {
+      "id": "classic",
+      "title": "经典单品 · 与SN707同一轨迹",
+      "hash": "5db7601c73e3fef6f968265b0acaef7addfae6cdbee52ee65f1f457ae8bd3fe5",
+      "samples": [
+        {
+          "id": "uid-1",
+          "label": "SN707 Miner UID 1",
+          "identity": "SN707 / UID 1",
+          "source": "已确认测试链实验",
+          "result": {
+            "complete": true,
+            "violations": [],
+            "soldTotal": 140,
+            "demandTotal": 140,
+            "fillRate": 1.0,
+            "totalCost": 491.56
+          },
+          "skuTotals": [],
+          "passed": true
+        },
+        {
+          "id": "uid-2",
+          "label": "SN707 Miner UID 2",
+          "identity": "SN707 / UID 2",
+          "source": "已确认测试链实验",
+          "result": {
+            "complete": true,
+            "violations": [],
+            "soldTotal": 140,
+            "demandTotal": 140,
+            "fillRate": 1.0,
+            "totalCost": 945.16
+          },
+          "skuTotals": [],
+          "passed": true
+        },
+        {
+          "id": "classic-buffer",
+          "label": "四日库存 · 本地对照",
+          "identity": "classic-buffer",
+          "source": "同轨迹真实重放",
+          "result": {
+            "complete": true,
+            "violations": [],
+            "soldTotal": 132,
+            "demandTotal": 140,
+            "fillRate": 0.9428571428571428,
+            "totalCost": 513.88
+          },
+          "skuTotals": [],
+          "passed": false
+        },
+        {
+          "id": "classic-daily",
+          "label": "固定日均 · 本地基线",
+          "identity": "classic-daily",
+          "source": "同轨迹真实重放",
+          "result": {
+            "complete": true,
+            "violations": [],
+            "soldTotal": 140,
+            "demandTotal": 140,
+            "fillRate": 1.0,
+            "totalCost": 899.8
+          },
+          "skuTotals": [],
+          "passed": true
+        }
+      ],
+      "defaultIds": [
+        "uid-1",
+        "uid-2",
+        "classic-buffer"
+      ]
+    },
+    {
+      "id": "league",
+      "title": "三货架联赛 · 每款独立过门槛",
+      "hash": "ee910be9d49244f8d33cd053fd0d06ad6ef95e22842311d75bcd7858cf9079ee",
+      "samples": [
+        {
+          "id": "league-daily",
+          "label": "基线 · 普通日均配货",
+          "identity": "archived-league-daily",
+          "source": "同轨迹真实重放",
+          "result": {
+            "complete": true,
+            "violations": [
+              "逐货架95%履约未通过"
+            ],
+            "soldTotal": 1173,
+            "demandTotal": 1260,
+            "fillRate": 0.930952380952381,
+            "totalCost": 4120.86
+          },
+          "skuTotals": [
+            {
+              "id": "fresh-01",
+              "sold": 138,
+              "demand": 140,
+              "fillRate": 0.9857142857142858,
+              "passed": true
+            },
+            {
+              "id": "fresh-02",
+              "sold": 757,
+              "demand": 770,
+              "fillRate": 0.9831168831168832,
+              "passed": true
+            },
+            {
+              "id": "fresh-03",
+              "sold": 278,
+              "demand": 350,
+              "fillRate": 0.7942857142857143,
+              "passed": false
+            }
+          ],
+          "passed": false
+        },
+        {
+          "id": "league-buffer",
+          "label": "基线 · 稳供混合配送",
+          "identity": "archived-league-buffer",
+          "source": "同轨迹真实重放",
+          "result": {
+            "complete": true,
+            "violations": [],
+            "soldTotal": 1260,
+            "demandTotal": 1260,
+            "fillRate": 1.0,
+            "totalCost": 6404.72
+          },
+          "skuTotals": [
+            {
+              "id": "fresh-01",
+              "sold": 140,
+              "demand": 140,
+              "fillRate": 1.0,
+              "passed": true
+            },
+            {
+              "id": "fresh-02",
+              "sold": 770,
+              "demand": 770,
+              "fillRate": 1.0,
+              "passed": true
+            },
+            {
+              "id": "fresh-03",
+              "sold": 350,
+              "demand": 350,
+              "fillRate": 1.0,
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "id": "league-player",
+          "label": "已完成试玩样例（匿名）",
+          "identity": "archived-local-player",
+          "source": "已完成本地玩家",
+          "result": {
+            "complete": true,
+            "violations": [],
+            "soldTotal": 1260,
+            "demandTotal": 1260,
+            "fillRate": 1.0,
+            "totalCost": 6404.72
+          },
+          "skuTotals": [
+            {
+              "id": "fresh-01",
+              "sold": 140,
+              "demand": 140,
+              "fillRate": 1.0,
+              "passed": true
+            },
+            {
+              "id": "fresh-02",
+              "sold": 770,
+              "demand": 770,
+              "fillRate": 1.0,
+              "passed": true
+            },
+            {
+              "id": "fresh-03",
+              "sold": 350,
+              "demand": 350,
+              "fillRate": 1.0,
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "defaultIds": [
+        "league-daily",
+        "league-buffer",
+        "league-player"
+      ]
+    }
+  ],
+  "rules": {
+    "classic": {
+      "days": 14,
+      "lead": 2,
+      "initial": 57,
+      "maxOrder": 500,
+      "capacity": 2000,
+      "purchase": 2,
+      "fixed": 3,
+      "holding": 0.12,
+      "shortage": 8,
+      "terminal": 1,
+      "threshold": 0.95
+    },
+    "league": {
+      "version": "three-shelf-v1",
+      "days": 14,
+      "threshold": 0.95,
+      "capacity": 600,
+      "cash": 1800,
+      "salePrice": 4,
+      "purchase": 2,
+      "holding": 0.06,
+      "shortage": 8,
+      "spoilage": 0.5,
+      "terminal": 0.5,
+      "maxQty": 200,
+      "normal": {
+        "lead": 2,
+        "capacity": 240,
+        "fixed": 3,
+        "perUnit": 0
+      },
+      "express": {
+        "lead": 1,
+        "capacity": 160,
+        "fixed": 6,
+        "perUnit": 0.9
+      },
+      "life": {
+        "fresh-01": 3,
+        "fresh-02": 5,
+        "fresh-03": 3
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "fresh-01",
+      "store": 0,
+      "sku": 411,
+      "start": "2024-04-06",
+      "end": "2024-04-19",
+      "source": "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fresh-02",
+      "store": 0,
+      "sku": 783,
+      "start": "2024-04-04",
+      "end": "2024-04-17",
+      "source": "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fresh-03",
+      "store": 0,
+      "sku": 439,
+      "start": "2024-06-04",
+      "end": "2024-06-17",
+      "source": "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "network": {
+    "confirmed": true,
+    "netuid": 707,
+    "block": 8650046,
+    "rewardPayoutVerified": false
+  },
+  "inputExample": {
+    "taskId": "<本局冻结任务ID>",
+    "challengeHash": "ee910be9d49244f8d33cd053fd0d06ad6ef95e22842311d75bcd7858cf9079ee",
+    "day": 1,
+    "inventoryBatches": {
+      "fresh-01": [
+        {
+          "qty": 57,
+          "born": 0,
+          "expires": 2
+        }
+      ],
+      "fresh-02": [
+        {
+          "qty": 180,
+          "born": 0,
+          "expires": 4
+        }
+      ],
+      "fresh-03": [
+        {
+          "qty": 78,
+          "born": 0,
+          "expires": 2
+        }
+      ]
+    },
+    "pipeline": [],
+    "cashAvailable": 1170,
+    "history7": {
+      "fresh-01": [
+        10,
+        30,
+        30,
+        10,
+        10,
+        10,
+        30
+      ],
+      "fresh-02": [
+        20,
+        100,
+        80,
+        50,
+        60,
+        40,
+        70
+      ],
+      "fresh-03": [
+        40,
+        30,
+        20,
+        0,
+        30,
+        0,
+        60
+      ]
+    },
+    "shipping": {
+      "normal": 2,
+      "express": 1
+    }
+  },
+  "outputExample": {
+    "runId": "<本地会话ID>",
+    "challengeHash": "ee910be9d49244f8d33cd053fd0d06ad6ef95e22842311d75bcd7858cf9079ee",
+    "day": 1,
+    "decision": {
+      "fresh-01": {
+        "qty": 0,
+        "shipping": "express"
+      },
+      "fresh-02": {
+        "qty": 58,
+        "shipping": "express"
+      },
+      "fresh-03": {
+        "qty": 102,
+        "shipping": "express"
+      }
+    }
+  },
+  "implementation": {
+    "localGame": true,
+    "deterministicReplay": true,
+    "signatureAuditChecks": 77,
+    "publicWeightsConfirmed": true,
+    "hiddenHoldout": false,
+    "multiValidatorProduction": false,
+    "commercialCustomersVerified": false,
+    "realPayoutVerified": false
+  },
+  "scope": "候选均取自实际同场景回放；演示样本集合与积分预算不等于已部署链上奖励池，不改变原榜单。"
+}

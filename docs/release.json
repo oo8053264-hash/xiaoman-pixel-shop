@@ -1,0 +1,13 @@
+{
+  "kind": "static-roadshow-public-archive",
+  "repository": "xiaoman-pixel-shop",
+  "base": "/xiaoman-pixel-shop/",
+  "generatedAt": "2026-12-13T09:17:25.414562+00:00",
+  "backendHosted": false,
+  "privateKeysIncluded": false,
+  "sourceSnapshots": {
+    "network-proof.json": "f96bea3f223fde8b2ab153774d8f0d5d44de8267a9502aecbebe66ab3d4f18f4",
+    "pitch-facts.json": "a288625878534692efb7cd7968f865caa9b907787521e18cc34c9f00148dc933",
+    "web-chain-proof.json": "1fd14f24c457dada180b2575052539391ad328da37d22d85d2e2db673802dd26"
+  }
+}

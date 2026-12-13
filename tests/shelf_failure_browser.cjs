@@ -1,0 +1,14 @@
+const {LocalBrowser,delay}=require('./local_browser.cjs'),fs=require('node:fs'),path=require('node:path');
+const base=process.argv[2],out=path.resolve('evidence/three-shelf'),b=new LocalBrowser(),save=(n,v)=>fs.writeFileSync(path.join(out,n+'.json'),JSON.stringify(v,null,2)),shot=n=>b.shot(path.join(out,n+'.png'));
+(async()=>{try{await b.launch(base+'/shelf');await b.wait('typeof shelfState!=="undefined"&&!!shelfState');await b.viewport(390,844,true);await shot('mobile-final-start');await b.fill('#shelf-nickname','隔离损耗与缺货体验');await b.click('#shelf-start-form button');await b.wait('!!document.getElementById("shelf-open")');let foundLoss=false,foundWaste=false;
+for(let day=1;day<=14;day++){
+  if(day===6){await b.key('Home',36,2);await delay(100);await shot('mobile-final-order');save('mobile-final-order-fold',await b.read("({width:innerWidth,height:innerHeight,scrollY,overflow:document.documentElement.scrollWidth>innerWidth,button:document.getElementById('shelf-open').getBoundingClientRect().toJSON()})"));await b.click('#shelf-rules');await b.click('#shelf-reduced');await b.click('#shelf-close')}
+  if(day<=5)await b.click('#shelf-plan');await b.click('#shelf-open');await b.wait(`document.getElementById('shelf-app').dataset.submitted==='${day}'`);const row=await b.read('shelfState.session.rows.at(-1)');
+  if(day===6){await b.wait("document.getElementById('shelf-app').dataset.phase==='night'");save('reduced-motion-event',await b.read('window.shelfAnimationEvents.at(-1)'));await b.click('#shelf-rules');await b.click('#shelf-reduced');await b.click('#shelf-close')}
+  const lost=Object.values(row.shelves).reduce((a,x)=>a+x.lost,0),waste=Object.values(row.shelves).reduce((a,x)=>a+x.spoilage,0);
+  if(lost&&!foundLoss){foundLoss=true;await delay(1500);await shot('mobile-actual-stockout-animation');save('actual-stockout-row',row)}
+  if(waste&&!foundWaste){foundWaste=true;await delay(2300);await shot('mobile-actual-spoilage-animation');save('actual-spoilage-row',row)}
+  if(await b.read("!!document.getElementById('shelf-skip')"))await b.click('#shelf-skip');await b.wait("document.getElementById('shelf-app').dataset.phase==='night'");if(day<14){await b.click('#shelf-next');await b.wait("document.getElementById('shelf-app').dataset.phase==='morning'")}
+}
+await b.click('#shelf-validate');await b.wait("document.getElementById('shelf-app').dataset.phase==='result'");await shot('mobile-failed-result');save('isolated-failed-session',await b.read('shelfState.session'));save('isolated-failure-animation-events',await b.read('window.shelfAnimationEvents'));await b.click('#shelf-weights');await shot('mobile-failed-weights');save('isolated-browser-errors',b.errors);console.log(JSON.stringify({completed:true,foundLoss,foundWaste}));
+}finally{await b.close()}})().catch(e=>{console.error(e);process.exitCode=1});

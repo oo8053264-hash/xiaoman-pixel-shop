@@ -1,0 +1,127 @@
+{
+  "verified": true,
+  "kind": "archived-public-testnet-evidence",
+  "recordedAt": "2026-12-13T06:53:28.135Z",
+  "network": {
+    "name": "Bittensor 公共测试网",
+    "netuid": 707,
+    "genesis": "0x8f9cf856bf558a14440e75569c9e58594757048d7b3a84b5d25f6bd978263105",
+    "endpoint": "wss://test.finney.opentensor.ai:443",
+    "recordedRuntimeSpec": 502
+  },
+  "owner": {
+    "coldkey": "5FLaePMjtYqXDHSduQGitcDw8rx9uzpvksDt1podjUuYXWb2"
+  },
+  "validator": {
+    "uid": 0,
+    "hotkey": "5CLZXR2J3FGDM5LW6iYQ7sJDKm8XRULZ6XsMDyezt6kF9yqf",
+    "permitAtBlock": true
+  },
+  "miners": [
+    {
+      "uid": 1,
+      "hotkey": "5Fq4UsHdfd4BJ2A71WhzzizGt2tbGKM6JMG6kV85k75rXxV2",
+      "role": "miner_steady",
+      "submissions": 14,
+      "cost": 491.56,
+      "fillRate": 1.0,
+      "score": 0.002034339653348523,
+      "scoreWeight": 0.6578595690183194,
+      "submittedU16": 65535,
+      "readbackU16": 65535,
+      "readbackWeight": 0.6578564330097673
+    },
+    {
+      "uid": 2,
+      "hotkey": "5CoSqz8BLqNca83NCHqhR8e6NiArW5HbBxsgQjNkdCFhZGs2",
+      "role": "miner_heavy",
+      "submissions": 14,
+      "cost": 945.16,
+      "fillRate": 1.0,
+      "score": 0.0010580219222142283,
+      "scoreWeight": 0.3421404309816805,
+      "submittedU16": 34084,
+      "readbackU16": 34084,
+      "readbackWeight": 0.3421435669902328
+    }
+  ],
+  "scenarioHash": "5db7601c73e3fef6f968265b0acaef7addfae6cdbee52ee65f1f457ae8bd3fe5",
+  "roundId": "signed-replenishment-1797143581183",
+  "auditChecksPassed": 77,
+  "weights": {
+    "txHash": "0x8aa5a99bdaf3f78a05f7267cfa2716a33b85910bd3102f40b80a245e58f3bc22",
+    "block": 8650046,
+    "blockHash": "0x51d6c579fb00a92e123f2a84a90f8d50137b99d8c2cf495d4e6122d759915c74",
+    "finalizedAt": "2026-12-13T06:52:28.421Z",
+    "mode": "plaintext SetWeights",
+    "storedRawU16": [
+      [
+        1,
+        65535
+      ],
+      [
+        2,
+        34084
+      ]
+    ],
+    "sameBlockReadback": true,
+    "events": [
+      "subtensorModule.WeightsSet(707,0)",
+      "system.ExtrinsicSuccess"
+    ]
+  },
+  "transactions": [
+    {
+      "label": "create-subnet",
+      "txHash": "0x45693bdf7028e28810c58186c3985f156d1e47fc062864bdb891b9e20ed9c009",
+      "finalizedHash": "0x2978da58e92ce931857d8ca5dc7d2e2cf7beba1956026b1859cafdf0479f35f6",
+      "finalizedBlock": 8649936,
+      "finishedAt": "2026-12-13T06:30:28.139Z"
+    },
+    {
+      "label": "register-miner_steady",
+      "txHash": "0x4100c3960b893ce7d5fab96b7558176efd4b4097bc671dc85ca645891ff8d819",
+      "finalizedHash": "0x973ee3126b77f8cc11cc1cb1f5c0cc839deca8c8b9390d7eae48d8fc8cd1cd21",
+      "finalizedBlock": 8649952,
+      "finishedAt": "2026-12-13T06:33:39.997Z"
+    },
+    {
+      "label": "register-miner_heavy",
+      "txHash": "0x801c92058b5a69b5d7a9aadb1d49bdd277ff3cf8371f9166b60494db4680a7ad",
+      "finalizedHash": "0x573ff457449191c9d06175cb298e7d85d37b2fb9d7d6dffaa735e2d9c6406cc5",
+      "finalizedBlock": 8649966,
+      "finishedAt": "2026-12-13T06:36:31.423Z"
+    },
+    {
+      "label": "activate-owned-subnet",
+      "txHash": "0x4394b77f6354cb17762817d59ec08c71f568b35bd8c4b9bdff4078b6a8669b90",
+      "finalizedHash": "0xec877ca206ec21c96f14605e2dd9d9284884010fa814e8133a0f0ee1e28ab1b5",
+      "finalizedBlock": 8649974,
+      "finishedAt": "2026-12-13T06:40:49.016Z"
+    },
+    {
+      "label": "set-weights",
+      "txHash": "0x8aa5a99bdaf3f78a05f7267cfa2716a33b85910bd3102f40b80a245e58f3bc22",
+      "finalizedHash": "0x51d6c579fb00a92e123f2a84a90f8d50137b99d8c2cf495d4e6122d759915c74",
+      "finalizedBlock": 8650046,
+      "finishedAt": "2026-12-13T06:52:28.421Z"
+    }
+  ],
+  "explorer": "https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Ftest.finney.opentensor.ai%3A443#/explorer/query/8650046",
+  "chainState": "https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Ftest.finney.opentensor.ai%3A443#/chainstate",
+  "sourceFiles": [
+    {
+      "file": "funded-rollout-receipt.json",
+      "sha256": "fd9180e3e4fe51e2c8bc8cc5a45b038d37479872a334857d640e8af37548932d"
+    },
+    {
+      "file": "weights-readback.json",
+      "sha256": "b0a4b89a3d2702ad4d8976133ffbf70f98d52f54bbc20c49716e4a5d009d7d7b"
+    }
+  ],
+  "liveRpcQueried": false,
+  "currentGameSubmitted": false,
+  "rewardPayoutVerified": false,
+  "scope": "这是已终局确认实验的公开归档摘要，不是实时链头；普通挑战、引导和三货架新局不会自动上链；学习积分不是链上奖励。",
+  "publicSummaryHash": "10c01fa0a83bb36781574748eefdabe6b4efa91f5a3879732c16bc62e7a6ffca"
+}
