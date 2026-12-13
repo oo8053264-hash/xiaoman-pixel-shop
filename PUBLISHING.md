@@ -1,6 +1,8 @@
 # GitHub Pages发布范围
 
-拟发布仓库：`oo8053264-hash/xiaoman-pixel-shop`，公开。GitHub Pages使用`main`分支的`/docs`目录。
+已发布仓库：[oo8053264-hash/xiaoman-pixel-shop](https://github.com/oo8053264-hash/xiaoman-pixel-shop)，公开。GitHub Pages使用`main`分支的`/docs`目录。
+
+线上网址：<https://oo8053264-hash.github.io/xiaoman-pixel-shop/>。2026-12-13已核实部署状态built，并在公网桌面与390px手机浏览器完成10项检查，奖励658/342/0、调预算、不合格零分、嵌套深链接、旧实验五步骤和最新网页链凭证均可用，无JavaScript异常。72组静态/服务端分配对照一致。账号通过Windows Git Credential Manager既有凭据及GitHub用户接口核验，无设备登录或新令牌要求。
 
 ## 线上与本机
 
